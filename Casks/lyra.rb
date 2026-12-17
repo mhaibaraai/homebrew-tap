@@ -1,6 +1,6 @@
 cask "lyra" do
-  version "0.1.0"
-  sha256 "56ee51000ae886412bcb46033847f8212ef181a735462ef9a5f22fdb247d1069"
+  version "0.2.0"
+  sha256 "500917632a828a8bbca7e84880c581ce388f02202c1a58d47cda34b3dd38228f"
 
   url "https://github.com/mhaibaraai/Lyra/releases/download/v#{version}/Lyra-#{version}-macOS-universal.zip"
   name "Lyra"
@@ -12,6 +12,7 @@ cask "lyra" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: ">= :sonoma"
 
   app "Lyra.app"
