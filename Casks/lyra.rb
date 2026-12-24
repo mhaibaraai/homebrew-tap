@@ -1,6 +1,6 @@
 cask "lyra" do
-  version "0.2.1"
-  sha256 "8a84d84c76759efd335fefffd447cffab968d1993f8d99e894186750e4bf3919"
+  version "0.3.0"
+  sha256 "99c86fb0db835ba59d07e5d57b8d67d198c35c6696a4fd3dea4d71d14be80683"
 
   url "https://github.com/mhaibaraai/Lyra/releases/download/v#{version}/Lyra-#{version}-macOS-universal.zip"
   name "Lyra"
